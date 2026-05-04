@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-apple-bg text-apple-text font-sans antialiased selection:bg-apple-blue selection:text-white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-apple-blue text-white rounded-xl hover:bg-apple-darkblue transition-all font-medium shadow-apple-sm flex items-center justify-center gap-2;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 bg-white text-apple-text border border-apple-border rounded-xl hover:bg-apple-lightgray transition-all font-medium shadow-sm flex items-center justify-center gap-2;
+  }
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white border border-apple-border rounded-xl focus:ring-4 focus:ring-apple-blue/20 focus:border-apple-blue outline-none transition-all text-apple-text placeholder-apple-gray;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-apple border border-apple-lightgray p-6;
+  }
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-apple;
+  }
+}
